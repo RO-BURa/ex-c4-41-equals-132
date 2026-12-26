@@ -1,0 +1,2 @@
+{"idx": 0, "cfg": {"r": 4, "pairs": [[3, 3], [3, 3]], "singles": []}, "result": "SAT", "time": 0.01, "dmin": 3, "nF": 5, "R": 1, "eF": 6, "blocks": [1, 1, 1, 1], "kmax": 0, "nperms": 3, "nvars": 424, "nclauses": 973, "model_ok": true, "graph6": "I{d@?gI@w"}
+{"idx": 1, "cfg": {"r": 4, "pairs": [[3, 3], [4, 3]], "singles": []}, "result": "SAT", "time": 0.0, "dmin": 3, "nF": 5, "R": 0, "eF": 5, "blocks": [1, 1, 2, 1], "kmax": 1, "nperms": 2, "nvars": 422, "nclauses": 975, "model_ok": true, "graph6": "I{d@?gRB_"}

@@ -1,0 +1,1 @@
+{"idx": 0, "cfg": {"r": 4, "pairs": [[4, 3], [4, 3]], "singles": []}, "result": "UNSAT", "time": 0.01, "dmin": 3, "nF": 6, "R": 0, "eF": 7, "blocks": [2, 1, 2, 1], "kmax": 2, "nperms": 3, "nvars": 933, "nclauses": 2184}

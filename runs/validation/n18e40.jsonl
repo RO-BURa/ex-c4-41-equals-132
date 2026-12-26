@@ -1,0 +1,2 @@
+{"idx": 0, "cfg": {"r": 5, "pairs": [[4, 4], [4, 4]], "singles": [5]}, "result": "UNSAT", "time": 0.06, "dmin": 4, "nF": 12, "R": 0, "eF": 21, "blocks": [2, 2, 2, 2, 4], "kmax": 1, "nperms": 10, "nvars": 7406, "nclauses": 21479}
+{"idx": 1, "cfg": {"r": 5, "pairs": [[4, 4], [5, 4]], "singles": [4]}, "result": "UNSAT", "time": 0.06, "dmin": 4, "nF": 12, "R": 0, "eF": 21, "blocks": [2, 2, 3, 2, 3], "kmax": 1, "nperms": 8, "nvars": 7342, "nclauses": 21243}

@@ -1,0 +1,1 @@
+19 42 vectors 704 SAT vectors 1 mismatches 0

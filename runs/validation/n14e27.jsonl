@@ -1,0 +1,2 @@
+{"idx": 0, "cfg": {"r": 4, "pairs": [[4, 4]], "singles": [4, 3]}, "result": "UNSAT", "time": 0.01, "dmin": 3, "nF": 9, "R": 0, "eF": 13, "blocks": [2, 2, 3, 2], "kmax": 3, "nperms": 6, "nvars": 3095, "nclauses": 7863}
+{"idx": 1, "cfg": {"r": 4, "pairs": [[4, 4], [4, 4]], "singles": []}, "result": "SAT", "time": 0.07, "dmin": 3, "nF": 9, "R": 1, "eF": 13, "blocks": [2, 2, 2, 2], "kmax": 4, "nperms": 7, "nvars": 3184, "nclauses": 8068, "model_ok": true, "graph6": "M{dAH?_DOd@cAP?q_"}

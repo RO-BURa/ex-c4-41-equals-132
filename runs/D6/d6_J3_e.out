@@ -1,0 +1,15 @@
+cfg 7 {'a': 1, 'pairs': [(7, 7), (7, 7), (7, 6)], 'singles': []} blocks [5, 5, 5, 5, 5, 4] R 5 cubes 97
+{'cube': 76, 'vec': [2, 2, 2, 1, 3, 1, 4], 'result': 'UNSAT', 'time': 3782.41, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 77, 'vec': [2, 2, 2, 1, 3, 2, 3], 'result': 'UNKNOWN', 'time': 7200.14, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 78, 'vec': [2, 2, 2, 1, 3, 3, 2], 'result': 'UNKNOWN', 'time': 7200.13, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 80, 'vec': [2, 2, 2, 2, 0, 2, 5], 'result': 'UNSAT', 'time': 63.38, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 79, 'vec': [2, 2, 2, 1, 3, 4, 1], 'result': 'UNSAT', 'time': 4523.57, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 81, 'vec': [2, 2, 2, 2, 0, 3, 4], 'result': 'UNSAT', 'time': 729.08, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 83, 'vec': [2, 2, 2, 2, 1, 1, 5], 'result': 'UNSAT', 'time': 35.86, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 82, 'vec': [2, 2, 2, 2, 0, 4, 3], 'result': 'UNSAT', 'time': 277.01, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 84, 'vec': [2, 2, 2, 2, 1, 2, 4], 'result': 'UNSAT', 'time': 5326.36, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 86, 'vec': [2, 2, 2, 2, 1, 4, 2], 'result': 'UNSAT', 'time': 1460.47, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 87, 'vec': [2, 2, 2, 2, 2, 0, 5], 'result': 'UNSAT', 'time': 40.2, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 85, 'vec': [2, 2, 2, 2, 1, 3, 3], 'result': 'UNKNOWN', 'time': 7200.13, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 88, 'vec': [2, 2, 2, 2, 2, 1, 4], 'result': 'UNSAT', 'time': 6611.52, 'cfg': 7, 'J': 3, 'tmax': True}
+{'cube': 89, 'vec': [2, 2, 2, 2, 2, 2, 3], 'result': 'UNKNOWN', 'time': 7200.18, 'cfg': 7, 'J': 3, 'tmax': True}

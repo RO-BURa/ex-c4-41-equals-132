@@ -1,0 +1,1 @@
+21 50 cubes 1397 SAT cubes 1 mismatches 0

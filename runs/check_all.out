@@ -1,0 +1,47 @@
+config 0 (whole)                                     1 / 1     
+config 1 (whole)                                     1 / 1     
+config 2 (whole)                                     1 / 1     
+config 3 (whole)                                     1 / 1     
+config 4 (whole)                                     1 / 1     
+config 6 (whole)                                     1 / 1     
+config 7 (whole)                                     1 / 1     
+config 8 (whole)                                     1 / 1     
+config 9 (whole)                                     1 / 1     
+config 5 (cubes)                                   169 / 169   
+config 5 vector 77 (row split, 31 sub-cubes)        31 / 31    
+config 10 (cubes)                                   72 / 72    
+config 11 (cubes)                                  786 / 786   
+config 12 (cubes)                                  546 / 546   
+config 14 (cubes)                                  433 / 433   
+config 15 (cubes)                                   97 / 97    
+config 17 (cubes)                                  491 / 491   
+config 18 (cubes, case a >= 1)                     533 / 533   
+config 13 (cubes, case a >= 2)                     337 / 337   
+config 16 (cubes, case a >= 2)                     496 / 496   
+k <= 3, a <= 1: degree-6 root config 0               5 / 5     
+k <= 3, a <= 1: degree-6 root config 1               9 / 9     
+k <= 3, a <= 1: degree-6 root config 2               5 / 5     
+k <= 3, a <= 1: degree-6 root config 3              60 / 60    
+k <= 3, a <= 1: degree-6 root config 4              44 / 44    
+k <= 3, a <= 1: degree-6 root config 5             172 / 172   
+k <= 3, a <= 1: degree-6 root config 6              55 / 55    
+k <= 3, a <= 1: degree-6 root config 7              97 / 97    
+Delta 8, part 1 (m >= 4)                         46001 / 46001 
+Delta 8, part 2 (m <= 3, K <= 2)                 15987 / 15987 
+Delta 8, part 3, config 10 (case a >= 1)          4231 / 4231  
+Delta 8, part 3, config 12 (case a >= 1)         26623 / 26623 
+Delta 8, part 3, config 13 (case a >= 1)         20256 / 20256 
+Delta 8, part 3, config 14 (case a >= 1)          8207 / 8207  
+Delta 8, part 3, config 15 (case a >= 1)          2121 / 2121  
+Delta 8, part 3, config 16 (case a >= 1)         21137 / 21137 
+Delta 8, part 3, config 17 (case a >= 1)          6977 / 6977  
+Delta 8, part 3, config 18 (case a >= 1)          9632 / 9632  
+Delta 8, part 3, a = 0: degree-6 root config 0       1 / 1     
+Delta 8, part 3, a = 0: degree-6 root config 1      47 / 47    
+Delta 8, part 3, a = 0: degree-6 root config 2       0 / 0     
+Delta 8, part 3, a = 0: degree-6 root config 3     270 / 270   
+Delta 8, part 3, a = 0: degree-6 root config 4     217 / 217   
+Delta 7, a = 0, d6 root config 0 (J=4)              54 / 54    
+Delta 7, a = 0, d6 root config 1 (J=4)             199 / 199   
+Delta 7, a = 0, d6 root config 2 (J=4)              87 / 87    
+ALL CASES UNSAT

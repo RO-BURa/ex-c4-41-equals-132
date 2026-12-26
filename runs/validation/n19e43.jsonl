@@ -1,0 +1,5 @@
+{"idx": 0, "cfg": {"r": 5, "pairs": [[4, 4], [4, 4]], "singles": [5]}, "result": "UNSAT", "time": 0.12, "dmin": 4, "nF": 13, "R": 1, "eF": 24, "blocks": [2, 2, 2, 2, 4], "kmax": 1, "nperms": 10, "nvars": 9301, "nclauses": 27867}
+{"idx": 1, "cfg": {"r": 5, "pairs": [[4, 4], [5, 4]], "singles": [4]}, "result": "UNSAT", "time": 0.08, "dmin": 4, "nF": 13, "R": 1, "eF": 24, "blocks": [2, 2, 3, 2, 3], "kmax": 1, "nperms": 8, "nvars": 9217, "nclauses": 27575}
+{"idx": 2, "cfg": {"r": 5, "pairs": [[4, 4], [5, 4]], "singles": [5]}, "result": "UNSAT", "time": 0.08, "dmin": 4, "nF": 13, "R": 0, "eF": 23, "blocks": [2, 2, 3, 2, 4], "kmax": 2, "nperms": 9, "nvars": 9336, "nclauses": 27867}
+{"idx": 3, "cfg": {"r": 5, "pairs": [[4, 4], [5, 5]], "singles": [4]}, "result": "UNSAT", "time": 0.06, "dmin": 4, "nF": 13, "R": 0, "eF": 23, "blocks": [2, 2, 3, 3, 3], "kmax": 2, "nperms": 10, "nvars": 9397, "nclauses": 28032}
+{"idx": 4, "cfg": {"r": 5, "pairs": [[5, 4], [5, 4]], "singles": [4]}, "result": "UNSAT", "time": 0.07, "dmin": 4, "nF": 13, "R": 0, "eF": 23, "blocks": [3, 2, 3, 2, 3], "kmax": 2, "nperms": 9, "nvars": 9383, "nclauses": 27971}

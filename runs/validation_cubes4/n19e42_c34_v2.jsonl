@@ -1,0 +1,8 @@
+{"cube": 1, "result": "UNSAT", "time": 0.13, "vec": [4, 2, 3, 3, 6, 0]}
+{"cube": 0, "result": "UNSAT", "time": 0.16, "vec": [3, 3, 3, 3, 6, 0]}
+{"cube": 3, "result": "UNSAT", "time": 0.08, "vec": [4, 3, 3, 3, 5, 0]}
+{"cube": 2, "result": "UNSAT", "time": 0.13, "vec": [4, 3, 3, 2, 6, 0]}
+{"cube": 4, "result": "UNSAT", "time": 0.12, "vec": [4, 4, 2, 2, 6, 0]}
+{"cube": 5, "result": "UNSAT", "time": 0.13, "vec": [4, 4, 3, 1, 6, 0]}
+{"cube": 6, "result": "UNSAT", "time": 0.08, "vec": [4, 4, 3, 2, 5, 0]}
+{"cube": 7, "result": "SAT", "time": 0.12, "vec": [4, 4, 3, 3, 4, 0]}

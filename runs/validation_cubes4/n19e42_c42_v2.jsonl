@@ -1,0 +1,4 @@
+{"cube": 1, "result": "UNSAT", "time": 0.16, "vec": [3, 4, 3, 3, 4, 2]}
+{"cube": 0, "result": "UNSAT", "time": 0.16, "vec": [3, 4, 2, 4, 4, 2]}
+{"cube": 3, "result": "UNSAT", "time": 0.12, "vec": [3, 4, 3, 4, 4, 1]}
+{"cube": 2, "result": "UNSAT", "time": 0.13, "vec": [3, 4, 3, 4, 3, 2]}

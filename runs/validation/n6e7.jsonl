@@ -1,0 +1,4 @@
+{"idx": 0, "cfg": {"r": 3, "pairs": [[2, 2]], "singles": [3]}, "result": "SAT", "time": 0.0, "dmin": 1, "nF": 2, "R": 0, "eF": 1, "blocks": [0, 0, 2], "kmax": 1, "nperms": 2, "nvars": 49, "nclauses": 98, "model_ok": true, "graph6": "E{CW"}
+{"idx": 1, "cfg": {"r": 3, "pairs": [[3, 1]], "singles": [3]}, "result": "UNSAT", "time": 0.01, "dmin": 1, "nF": 2, "R": 0, "eF": 0, "blocks": [1, 0, 2], "kmax": 2, "nperms": 1, "nvars": 50, "nclauses": 96}
+{"idx": 2, "cfg": {"r": 3, "pairs": [[3, 2]], "singles": [2]}, "result": "SAT", "time": 0.0, "dmin": 1, "nF": 2, "R": 0, "eF": 1, "blocks": [1, 0, 1], "kmax": 1, "nperms": 0, "nvars": 37, "nclauses": 69, "model_ok": true, "graph6": "E{OW"}
+{"idx": 3, "cfg": {"r": 3, "pairs": [[3, 3]], "singles": [1]}, "result": "UNSAT", "time": 0.0, "dmin": 1, "nF": 2, "R": 0, "eF": 1, "blocks": [1, 1, 0], "kmax": 2, "nperms": 1, "nvars": 45, "nclauses": 86}

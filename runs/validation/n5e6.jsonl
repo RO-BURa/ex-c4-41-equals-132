@@ -1,0 +1,1 @@
+{"idx": 0, "cfg": {"r": 4, "pairs": [[2, 2], [2, 2]], "singles": []}, "result": "SAT", "time": 0.01, "dmin": 2, "nF": 0, "R": 0, "eF": 0, "blocks": [0, 0, 0, 0], "kmax": 0, "nperms": 3, "nvars": 0, "nclauses": 0, "model_ok": true, "graph6": "D{c"}

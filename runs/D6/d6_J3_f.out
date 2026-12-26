@@ -1,0 +1,5 @@
+cfg 7 {'a': 1, 'pairs': [(7, 7), (7, 7), (7, 6)], 'singles': []} blocks [5, 5, 5, 5, 5, 4] R 5 cubes 97
+{'cube': 91, 'vec': [2, 2, 2, 2, 2, 4, 1], 'result': 'UNSAT', 'time': 3563.17, 'cfg': 7, 'J': 3, 'tmax': True, 'tmin': False, 'farmax': False, 'unitlex': False}
+{'cube': 92, 'vec': [2, 2, 2, 2, 3, 0, 4], 'result': 'UNSAT', 'time': 1076.12, 'cfg': 7, 'J': 3, 'tmax': True, 'tmin': False, 'farmax': False, 'unitlex': False}
+{'cube': 90, 'vec': [2, 2, 2, 2, 2, 3, 2], 'result': 'UNKNOWN', 'time': 14400.14, 'cfg': 7, 'J': 3, 'tmax': True, 'tmin': False, 'farmax': False, 'unitlex': False}
+{'cube': 94, 'vec': [2, 2, 2, 2, 3, 2, 2], 'result': 'UNKNOWN', 'time': 160.25, 'cfg': 7, 'J': 3, 'tmax': True, 'tmin': False, 'farmax': False, 'unitlex': False}

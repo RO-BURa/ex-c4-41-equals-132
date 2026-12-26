@@ -1,0 +1,4 @@
+{"idx": 0, "cfg": {"r": 4, "pairs": [[4, 3]], "singles": [4, 3]}, "result": "UNSAT", "time": 0.01, "dmin": 3, "nF": 8, "R": 0, "eF": 11, "blocks": [2, 1, 3, 2], "kmax": 2, "nperms": 4, "nvars": 2208, "nclauses": 5592}
+{"idx": 1, "cfg": {"r": 4, "pairs": [[4, 4]], "singles": [3, 3]}, "result": "UNSAT", "time": 0.01, "dmin": 3, "nF": 8, "R": 0, "eF": 11, "blocks": [2, 2, 2, 2], "kmax": 2, "nperms": 6, "nvars": 2244, "nclauses": 5694}
+{"idx": 2, "cfg": {"r": 4, "pairs": [[4, 3], [4, 4]], "singles": []}, "result": "SAT", "time": 0.01, "dmin": 3, "nF": 8, "R": 1, "eF": 11, "blocks": [2, 1, 2, 2], "kmax": 3, "nperms": 4, "nvars": 2233, "nclauses": 5630, "model_ok": true, "graph6": "L{dAH?TC_W@H?t"}
+{"idx": 3, "cfg": {"r": 4, "pairs": [[4, 4], [4, 4]], "singles": []}, "result": "SAT", "time": 0.01, "dmin": 3, "nF": 8, "R": 0, "eF": 10, "blocks": [2, 2, 2, 2], "kmax": 4, "nperms": 7, "nvars": 2332, "nclauses": 5882, "model_ok": true, "graph6": "L{dAH?`DOd@cAo"}
