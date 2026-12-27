@@ -13,6 +13,15 @@ and ex(41; C₄) ≤ 132. Together with McKay's lower bound, **ex(41; C₄) = 13
 
 The lower bound 132 is taken from the literature (OEIS A006855); no 132-edge graph was rebuilt here.
 
+## Corollary: ex(42; C₄) ≤ 138
+
+Let G be a C₄-free graph with 42 vertices and 139 edges. Deleting any vertex v leaves a C₄-free graph on
+41 vertices with 139 − deg(v) edges, so 139 − deg(v) ≤ ex(41; C₄) = 132 and deg(v) ≥ 7. Then the degree sum
+is at least 42 · 7 = 294, but it equals 2 · 139 = 278, a contradiction. Hence **ex(42; C₄) ≤ 138**.
+
+This improves the upper bound 139 listed in OEIS A006855 (M. Alekseyev 2023). With McKay's lower bound
+(2022), 137 ≤ ex(42; C₄) ≤ 138. Whether a 138-edge graph exists is still open.
+
 ## Known values used
 
 ex(38) = 117, ex(39) = 122, ex(40) = 127 (OEIS A006855). See `code/exvals.py` and `EX` in `code/enc.py`.
